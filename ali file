@@ -1,0 +1,125 @@
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+print(a is b)
+print(a==b)
+print(a is c)
+print(id(a))
+print(id(b))
+print(id(c))
+print(5 and 6)
+print(5 or 6)
+print("hi" and 0)
+print("hi" or 0)
+print(1 and 0)
+print(1 or 0)
+print("" and 0)
+print("" or 0)
+student =["Ram","Shyam","Syham"]
+print (student[0])
+print(student)
+student[0] ="Hari"
+
+studentsEnrolled = {
+
+"name": "junaid",
+"age": 234,
+"courses":"msc in datascience" 
+"subject":["maths", "science", "English"]
+
+print(students "msc in datascience"),
+"subject":(nrolled)
+print(studentsEnrolled.keys())
+print(studentsEnrolled["name"])
+print(f"the name of the students is {studentsEnrolled["name"]}, the age od the student {studentsEnrolled["age"]} the course of Enrolled is {studentsEnrolled}")
+
+name = "entrance"
+print(name[0])
+print(name[1])
+print(name[-4])
+print(name[-5])
+print(name[-8])
+
+nameFortesting = "python"
+print (nameFortesting.upper())
+nameFortesting = namefortesting.upper() #text changed to uppercase
+print(nameFortesting)
+name(name)
+name(name123)}
+
+marks = int(input("Enter the number"))
+
+if(marks >= 80):
+    print("Distinction")
+elif(mark >= 60 )
+    print("Fist Division")
+else:
+     print("fail")
+
+
+username = "ali"
+password = "456"
+
+
+username = input ("Enter username:")
+password = input ("Enter password:")
+
+
+if name == correct_username and password == correct _password :... 
+
+
+passwordset = input ("Enter the passwordset")
+passwordTyped = input ("Enter the passwordTyped")
+usernameset = input("Enter  the usernameset")
+usernameTyped = input("Enter the name")
+
+if (usernameset == usernameTyped and passwordset == passwordTyped):
+   print("correct password and username")
+
+eilf(usernamaset != usernamaTyped and passwordset != passwordTyped):
+print ("incorrect password and username")
+
+
+for i in range(6):
+    print(i , end= "")
+
+num1 = int(intput("Enter the number"))
+for i in range(1, num1+6):
+    print(i)
+
+num2 = int(input("Enter the number"))
+count = 0 
+if(num2 <=1):
+    print("Not prime")
+else:
+    for i in range (1, num2+1):
+        if(num2 % i == 0):
+            count += 1    
+
+if count == 2:
+    print("prime")
+else:
+    print("not prime")      
+
+
+for i in range(6):
+    if i == 3:
+        break 
+    print(i)
+
+pwd =2324
+for i in  range(6):
+    pwd2  =int(input("Enter the password"))
+    if (pwd2 ==pwd):
+      print("correct")
+    break
+print ("wromg")
+
+for i in range(1, 10,2):
+    print(i)
+
+
+i = 1
+while (i <= 5):
+    print(i)
+    i = i +1

@@ -1,0 +1,35 @@
+ # This is a variable 
+""" 
+x , y, z = 10 , 20 , 30 
+print("The name of the person (name)the age (age)of ten person " .format (name = "n
+"""
+name = 67 
+age =  56 
+print ("name %s , age %d " %(name , age ))
+print ("python" "is" "fun" )
+print (2025, 6, 15, sep="-")# 2025-6-15
+a = int(input ("Enter the name"))
+print(a)
+
+
+
+print("hello \r hi")
+
+
+path2 = "C:\\new\\folder"
+
+folderpath3 = "C:\new\folder"
+print(chr(65))
+print(ord('A'))
+print (path_CSV)
+
+print("Apple","Banana")
+a, b = 10, 20
+print(a)
+print(b)
+a,b = b, a
+# print (1/0)
+print(false and 1/0)
+print (false and 1/0)
+
+
